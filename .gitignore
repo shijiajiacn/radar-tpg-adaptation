@@ -12,3 +12,6 @@ results*/
 *.zip
 *.tar
 logs/
+
+# test fixture of the processing chain (one raw ADC frame, 442 KB)
+!processing_chain/fixtures/*.bin

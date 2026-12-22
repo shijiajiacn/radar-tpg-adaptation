@@ -1,0 +1,3 @@
+*.bin binary
+*.pcd -text
+* text=auto eol=lf
