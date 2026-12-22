@@ -63,5 +63,5 @@ pip install -r requirements.txt      # versions used for the paper (PyTorch with
 
 ## License
 
-[TODO: choose, e.g. MIT for code]. The re-implemented baselines follow the published descriptions of mm-TPG and
+The code is released under the MIT License (see `LICENSE`). The dataset has its own licence, stated in its record. The re-implemented baselines follow the published descriptions of mm-TPG and
 Tesla-Rapture; no code of those works is included.
