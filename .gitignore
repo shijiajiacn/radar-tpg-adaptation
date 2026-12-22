@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+runs*/
+results*/
+*.npz
+*.npy
+*.pt
+*.pth
+*.bin
+*.zip
+*.tar
+logs/

@@ -1,0 +1,7 @@
+# Versions used for the paper (RTX 3090, CUDA 12.8); other recent versions are expected to work.
+torch==2.11.0
+torchvision==0.26.0
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+scikit-learn>=1.3
