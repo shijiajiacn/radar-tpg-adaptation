@@ -1,7 +1,7 @@
 # Label-free cross-scene adaptation of mmWave radar traffic-police gesture recognition
 
-Code for the paper *"Knowing When Temporal Consistency Helps: Label-Free Cross-Scene Adaptation of mmWave Radar
-Traffic-Police Gesture Recognition"* (submitted to IEEE Transactions on Intelligent Transportation Systems).
+Code for the paper *"TC-SHOT: Temporally Consistent Source-Free Adaptation for Cross-Scene Traffic Police Gesture
+Recognition Using Millimeter-Wave Radar"* (submitted to IEEE Transactions on Intelligent Transportation Systems).
 by Jiajia Shi, Qingbo Xia, Weiping Ding, Quan Shi, Zhihuo Xu, Liu Chu and Robin Braun.
 
 The dataset, TCG-Radar v1.0, is released separately on Zenodo under CC BY 4.0: https://doi.org/10.5281/zenodo.25526994.
