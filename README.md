@@ -2,9 +2,10 @@
 
 Code for the paper *"Knowing When Temporal Consistency Helps: Label-Free Cross-Scene Adaptation of mmWave Radar
 Traffic-Police Gesture Recognition"* (submitted to IEEE Transactions on Intelligent Transportation Systems).
-[TODO: authors, citation, link once available]
+by Jiajia Shi, Qingbo Xia, Weiping Ding, Quan Shi, Zhihuo Xu, Liu Chu and Robin Braun.
 
-The dataset is released separately: [TODO: DOI of the data record(s)].
+The dataset, TCG-Radar v1.0, is released separately on Zenodo under CC BY 4.0: https://doi.org/10.5281/zenodo.25526994.
+The raw ADC files are not part of that release; `raw_adc_manifest.csv` in the record lists their sizes and checksums.
 
 ## Contents
 
@@ -24,9 +25,8 @@ pip install -r requirements.txt      # versions used for the paper (PyTorch with
 
 ## Reproduce
 
-1. **Point clouds.** Download the raw ADC archives and `recordings_v5.npz` from the data record. Either use the
-   released `recordings_v5.npz` (sha256 `c01057a2…993ef9`) or rebuild it from the raw data with
-   `processing_chain/run_rebuild.py` (see its `00_START_HERE.md`).
+1. **Point clouds.** Download `recordings_v5.npz` (sha256 `c01057a2…993ef9`) from the data record. It was built from the raw
+   ADC files with `processing_chain/run_rebuild.py` (see its `00_START_HERE.md`); those files are not in the record.
 2. **Experiments.** Copy `recordings_v5.npz` to `own_data/data/`. Then run each stage, from `check` to `analysis`, in
    order:
 
